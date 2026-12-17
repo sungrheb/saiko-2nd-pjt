@@ -25,3 +25,9 @@ This block is written and re-added by `next dev` — verify at `node_modules/nex
 - 실행 중인 앱의 런타임 검증은 `next-dev-loop` 스킬(`/_next/mcp` + `agent-browser`)로 한다. 브라우저 확인을 요구하는 다른 스킬(`implement`, `build-prototype` 등)도 같은 도구를 쓴다.
 - `agent-browser`를 세션에서 처음 쓰기 전에 `agent-browser skills get core`를 실행해 설치된 버전의 사용법을 읽고 따른다.
 - Playwright(`e2e/*.spec.ts`, `bun run test:e2e`)는 반복 실행할 E2E 테스트 코드 전용이다. 런타임 검증을 Playwright 스크립트로 대신하지 않는다.
+
+<!-- BEGIN:github-actions-live-docs -->
+# GitHub Actions
+
+워크플로(`.github/workflows/`)를 작성하거나 고치기 전에 공식 문서 색인 https://docs.github.com/llms.txt 를 가져와 해당 문서를 찾아 읽는다. `schedule` 트리거, 권한(`permissions`), 시크릿, 실행 제한은 바뀔 수 있으므로 기억에 의존하지 말고, 사용하는 action의 버전과 문서 내용을 대조한다.
+<!-- END:github-actions-live-docs -->
