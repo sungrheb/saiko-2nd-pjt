@@ -6,6 +6,8 @@ export default defineConfig({
   // tsconfig.json의 "@/*" 경로 별칭을 Vite가 직접 해석한다.
   resolve: { tsconfigPaths: true },
   test: {
+    // Node 22에서 기본 forks 풀이 시작되지 않아 threads 풀을 쓴다.
+    pool: "threads",
     environment: "jsdom",
     setupFiles: ["./vitest.setup.ts"],
     passWithNoTests: true,
